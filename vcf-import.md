@@ -17,7 +17,7 @@ The import process takes less than a minute for a typical WGS VCF containing abo
 
 ## References and chromosome names
 
-The genetic reference used for variant calling must be known prior to import. An attempt is made to derive the reference from the VCF header information using [biograph refhash](biograph%20refhash). If the reference cannot be determined, it must be provided explicitly using the `--refhash` (or `-r`) option.
+The genetic reference used for variant calling must be known prior to import. An attempt is made to derive the reference from the VCF header information using [biograph refhash](refhash). If the reference cannot be determined, it must be provided explicitly using the `--refhash` (or `-r`) option.
 
 The vdb uses the genetic reference to enforce rules for data consistency:
 
