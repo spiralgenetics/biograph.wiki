@@ -34,7 +34,7 @@ The k-mers are then counted, and a distribution of k-mer counts is considered.
 
 If we plot the k-mer counts for a 30X WGS on a graph, we see a bimodal distribution: 
 
-![kmers.png](kmers.png)
+![images/kmers.png](images/kmers.png)
 
 A typical k-mer count distribution. The k-mers to the right of the cutoff (count ≥ 5) are shaded blue, and are used for read correction. The k-mers to the left of the cutoff (< 5) are discarded. 
 
