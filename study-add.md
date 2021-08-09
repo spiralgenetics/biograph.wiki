@@ -1,5 +1,3 @@
-# study add
-
 Use the `biograph vdb study add` command to add variants to a study. Variant entries may come from imported VCFs or from other studies. Any number of sample names, aids, or wildcards may be specified. If a sample name is specified, all VCFs matching that sample name will be added. Use aids to specify specify specific VCFs.
 
 ```
