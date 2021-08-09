@@ -70,7 +70,11 @@ Processing then proceeds with the resulting error-corrected reads.
 
 We benchmarked the read correction step using data simulated with Mason ([http://www.seqan.de/apps/mason/](http://www.seqan.de/apps/mason/)). We simulated reads for whole human genome sequencing experiments on human reference hg19 using an Illumina HiSeq machine with 30x, 45x and 60x coverage.
 
-[Read Correction results on simulated data](Read%20Correction%20results%20on%20simulated%20data%20579cb15aaaf34e56afde8b3499c584d7.csv)
+|Read depth|Total read count|Reads w/o errors before correction|Remaining after correction|Reads w/errors before correction|Error reads corrected|
+|-------|--------|--------|--------|--------|--------|
+|30x WGS|32166263|20522011|20521863|11644252|10579162|
+|45x wGS|48252264|30785990|30785933|17466274|15957764|
+|60x WGS|64330880|41034875|41034827|23296005|21388977|
 
 Approximately 91% of reads with an error are corrected. The remaining approximately 9% of reads with errors are discarded. This makes up approximately 3% of the total number of reads.
 
