@@ -1,5 +1,3 @@
-# What is Inside a BioGraph?
-
 A BioGraph consists of a directory ending in `.bg` with several files beneath it.
 
 ```bash
