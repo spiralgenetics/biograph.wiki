@@ -1,5 +1,3 @@
-# study export
-
 The `biograph vdb study export` command performs the following actions:
 
 - All variant entries in the study at the given checkpoint are merged, creating a single representation for every unique chrom + pos + ref + alt.
