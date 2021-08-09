@@ -15,27 +15,27 @@ Hello World
 
 ---
 
-[BioGraph for Population Scale Genomics](BioGraph%20v7%20User's%20Guide/BioGraph%20for%20Population%20Scale%20Genomics)
+[BioGraph for Population Scale Genomics](BioGraph%20for%20Population%20Scale%20Genomics)
 
-[Installation](BioGraph%20v7%20User's%20Guide/Installation)
+[Installation](Installation)
 
-[Quick Start](BioGraph%20v7%20User's%20Guide/Quick%20Start)
+[Quick Start](Quick%20Start)
 
-[Customizing the BioGraph Pipeline](BioGraph%20v7%20User's%20Guide/Customizing%20the%20BioGraph%20Pipeline)
+[Customizing the BioGraph Pipeline](Customizing%20the%20BioGraph%20Pipeline)
 
-[What is Inside a BioGraph?](BioGraph%20v7%20User's%20Guide/What%20is%20Inside%20a%20BioGraph)
+[What is Inside a BioGraph?](What%20is%20Inside%20a%20BioGraph)
 
-[Optimizing Performance](BioGraph%20v7%20User's%20Guide/Optimizing%20Performance)
+[Optimizing Performance](Optimizing%20Performance)
 
-[Understanding Read Correction](BioGraph%20v7%20User's%20Guide/Understanding%20Read%20Correction)
+[Understanding Read Correction](Understanding%20Read%20Correction)
 
-[BioGraph Command Reference](BioGraph%20v7%20User's%20Guide/BioGraph%20Command%20Reference)
+[BioGraph Command Reference](BioGraph%20Command%20Reference)
 
-[vdb Variant DataBase](BioGraph%20v7%20User's%20Guide/vdb%20Variant%20DataBase)
+[vdb Variant DataBase](vdb%20Variant%20DataBase)
 
-[System Requirements](BioGraph%20v7%20User's%20Guide/System%20Requirements)
+[System Requirements](System%20Requirements)
 
-[Troubleshooting](BioGraph%20v7%20User's%20Guide/Troubleshooting)
+[Troubleshooting](Troubleshooting)
 
 ## For more help
 
