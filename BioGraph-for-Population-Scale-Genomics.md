@@ -1,5 +1,3 @@
-# BioGraph for Population Scale Genomics
-
 The ongoing expansion of genomics sequencing continues to produce data at an incredible pace. Global sequencing capacity has expanded by approximately one exabase per year since 2015, and [will approach one zettabase per year](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002195) by 2025.
 
 As your genomics project approaches population scale, you will face the unique challenge of comparing large genomic datasets in a comprehensive and cost-effective way. Traditional analysis pipelines begin to break down as projects grow from dozens, to hundreds, to thousands of whole-genome samples.
