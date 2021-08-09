@@ -1,5 +1,3 @@
-# anno export
-
 To export an annotation from the vdb, use `biograph vdb anno export`. This restores the file originally uploaded via `vdb anno import`.
 
 Use the `--aid` or `-a` switch to specify the aid of the annotation you want to export. You can look up the aid for any sample using `vdb anno list`.
