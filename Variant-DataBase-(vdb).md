@@ -1,4 +1,4 @@
-The BioGraph variant database (**vdb**) solves the performance and organizational problems of VCF by leveraging cloud-based storage, distributed queries, and modern design principles.
+The BioGraph Variant DataBase (**vdb**) solves the performance and organizational problems of VCF by leveraging cloud-based storage, distributed queries, and modern design principles.
 
 # Major features
 
