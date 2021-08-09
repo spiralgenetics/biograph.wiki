@@ -1,5 +1,3 @@
-# BioGraph v7 User's Guide
-
 Welcome to the online BioGraph™  User's Guide. This guide covers BioGraph v7.0.0 or later.
 
 ## Conventions used in this guide
