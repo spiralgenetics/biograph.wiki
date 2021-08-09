@@ -40,7 +40,7 @@ These files comprise the complete BioGraph:
 
 The `qc/` folder contains logs, statistics, and reports from various commands. The files that are present depend on which commands have been run. In general, log files end in `.txt` and statistics end in `.json`. The runtime of each stage run by `full_pipeline` is saved to `timings.json`. The `kmer_quality_report*.html` files are generated during the `create` step. They provide a visualization of the kmer counts, which is useful for validating the cutoff chosen by the `--min-kmer-count` parameter. 
 
-![Screen_Shot_2019-12-06_at_1.18.24_PM.png](Screen_Shot_2019-12-06_at_1.18.24_PM.png)
+![images/inside.png](images/inside.png)
 
 Cumulative kmer counts shown in kmer_quality_report.html.
 
