@@ -2,7 +2,7 @@ The `biograph create` command converts reads from BAM, CRAM, or FASTQ to BioGrap
 
 # Essential parameters
 
-- `--reads`: input file to process. See the [Supported input read formats]() discussion below.
+- `--reads`: input file to process. See the [Supported input read formats](#supported-input-read-formats) discussion below.
 - `--out`: output BioGraph. It should end with `.bg`.
 - `--ref`: the BioGraph reference directory. If your input reads are in CRAM format, this reference must match the reference FASTA used to compress the CRAM. Otherwise, you can use any BioGraph reference to create a BioGraph from reads. No reference-specific information is stored in the BioGraph, but the closer the reference matches the input reads, the faster the create process will work.
 - `--tmp`: Specify the temporary storage location. This directory should be as large and fast as possible. See [System Requirements](System%20Requirements) for specific requirements. Best performance is achieved using NVMe or SATA SSD in a striped RAID configuration.
