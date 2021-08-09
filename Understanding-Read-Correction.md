@@ -16,19 +16,19 @@ Read errors are corrected using a novel implementation of the [A-star (A*) path-
 
 K-mers are generated from the reads during the import process. The default k-mer size is 30. Below is an example given a k-mer size of 6:
 
-![image1.png](image1.png)
+![images/image1.png](images/image1.png)
 
 All kmers from all reads are counted using a high-performance multi-pass bloom filter:
 
-![image8.png](image8.png)
+![images/image8.png](images/image8.png)
 
 K-mers less abundant than a threshold (default: 4 or less) are discarded:
 
-![image2.png](image2.png)
+![images/image2.png](images/image2.png)
 
 The remaining k-mers are considered “true”. The counts are discarded:
 
-![image7.png](image7.png)
+![images/image7.png](images/image7.png)
 
 The k-mers are then counted, and a distribution of k-mer counts is considered.
 
@@ -44,25 +44,25 @@ A cutoff is chosen near the minimum point between the two peaks. Any k-mers to t
 
 A [de Bruijn graph](https://en.wikipedia.org/wiki/De_Bruijn_graph) is constructed from the remaining set of true k-mers, as if for *de* *novo* assembly. This graph represents an error-free reconstruction of the true read sequences. It allows for computationally efficient identification of error-free reads and correction of erroneous bases in all other reads using the A* search algorithm.
 
-![image3.png](image3.png)
+![images/image3.png](images/image3.png)
 
 Reads where all k-mers map perfectly to the graph do not require correction.
 
-![image10.png](image10.png)
+![images/image10.png](images/image10.png)
 
 For reads that imperfectly map to the graph, one or more globally optimum base substitutions are located so that the read aligns to the graph with no mismatches and differs by the smallest possible number of changes from the original read. 
 
-![image4.png](image4.png)
+![images/image4.png](images/image4.png)
 
 Read errors often occur at the end of the read. Bases may be automatically trimmed during read correction. Correction starts at the beginning of a read up to the maximum allowed number of base substitutions (by default 8). Once this number of bases substitutions is reached, the read is trimmed starting from the next erroneous base.  An example using a default of a maximum of 3 corrections follows:
 
-![image6.png](image6.png)
+![images/image6.png](images/image6.png)
 
-![image5.png](image5.png)
+![images/image5.png](images/image5.png)
 
 The total number of bases corrected and the fraction of reads that may be automatically trimmed can be selected as appropriate for your dataset. By default, up to eight bases may be corrected (requiring a minimum of two good bases between them), and reads may be trimmed automatically down to a minimum of 70% of the original length. Reads that cannot meet the read correction criteria are discarded.
 
-![image9.png](image9.png)
+![images/image9.png](images/image9.png)
 
 Processing then proceeds with the resulting error-corrected reads.
 
