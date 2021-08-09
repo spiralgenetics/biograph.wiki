@@ -98,15 +98,11 @@ optional arguments:
 
 The `biograph vdb vcf` commands are used import and manipulate VCF data.
 
-[vcf import](vcf%20import) 
-
-[vcf export](vcf%20export) 
-
-[vcf list](vcf%20list) 
-
-[vcf delete](vcf%20delete) 
-
-[vcf sort](vcf%20sort) 
+* [vcf import](vcf%20import) 
+* [vcf export](vcf%20export) 
+* [vcf list](vcf%20list) 
+* [vcf delete](vcf%20delete) 
+* [vcf sort](vcf%20sort) 
 
 ```
 $ biograph vdb vcf
@@ -132,25 +128,16 @@ optional arguments:
 
 The `biograph vdb study` commands are used group VCF variants into a study. Studies allow variants to be filtered or merged, and a checkpoint is created each time a change is made. Merged studies can then be exported back into VCF for further processing by other tools.
 
-[study create](study%20create) 
-
-[study list](study%20list) 
-
-[study show](study%20show) 
-
-[study add](study%20add) 
-
-[study filter](study%20filter) 
-
-[study export](study%20export) 
-
-[study freeze](study%20freeze) 
-
-[study unfreeze](study%20unfreeze) 
-
-[study revert](study%20revert) 
-
-[study delete](study%20delete) 
+* [study create](study%20create) 
+* [study list](study%20list) 
+* [study show](study%20show) 
+* [study add](study%20add) 
+* [study filter](study%20filter) 
+* [study export](study%20export) 
+* [study freeze](study%20freeze) 
+* [study unfreeze](study%20unfreeze) 
+* [study revert](study%20revert) 
+* [study delete](study%20delete) 
 
 ```
 $ biograph vdb study
@@ -184,13 +171,10 @@ optional arguments:
 
 The `biograph vdb anno` commands are used to import and maintain variant annotation data in a variety of formats.
 
-[anno import](anno%20import) 
-
-[anno export](anno%20export) 
-
-[anno list](anno%20list) 
-
-[anno delete](anno%20delete)
+* [anno import](anno%20import) 
+* [anno export](anno%20export) 
+* [anno list](anno%20list) 
+* [anno delete](anno%20delete)
 
 ```
 $ biograph vdb anno
@@ -219,42 +203,23 @@ optional arguments:
 
 # All vdb commands
 
-[vcf import](vcf%20import)
-
-[vcf export](vcf%20export)
-
-[vcf list](vcf%20list)
-
-[vcf delete](vcf%20delete)
-
-[vcf sort](vcf%20sort)
-
-[study create](study%20create)
-
-[study delete](study%20delete)
-
-[study list](study%20list)
-
-[study show](study%20show)
-
-[study add](study%20add)
-
-[study filter](study%20filter)
-
-[study export](study%20export)
-
-[study freeze](study%20freeze)
-
-[study unfreeze](study%20unfreeze)
-
-[study revert](study%20revert)
-
-[study delete](study%20delete)
-
-[anno import](anno%20import)
-
-[anno export](anno%20export)
-
-[anno list](anno%20list)
-
-[anno delete](anno%20delete)
+* [anno delete](anno%20delete)
+* [anno export](anno%20export)
+* [anno import](anno%20import)
+* [anno list](anno%20list)
+* [study add](study%20add)
+* [study create](study%20create)
+* [study delete](study%20delete)
+* [study delete](study%20delete)
+* [study export](study%20export)
+* [study filter](study%20filter)
+* [study freeze](study%20freeze)
+* [study list](study%20list)
+* [study revert](study%20revert)
+* [study show](study%20show)
+* [study unfreeze](study%20unfreeze)
+* [vcf delete](vcf%20delete)
+* [vcf export](vcf%20export)
+* [vcf import](vcf%20import)
+* [vcf list](vcf%20list)
+* [vcf sort](vcf%20sort)
