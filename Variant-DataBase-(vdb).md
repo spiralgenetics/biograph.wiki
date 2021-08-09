@@ -96,7 +96,7 @@ optional arguments:
 
 # VCF commands
 
-The `biograph vdb vcf` commands are used import and manipulate VCF data.
+The `biograph vdb vcf` commands are used to import and manipulate VCF data.
 
 * [vcf import](vcf%20import) 
 * [vcf export](vcf%20export) 
