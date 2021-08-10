@@ -25,6 +25,16 @@ If the time to create a BioGraph appears to be significantly longer than expecte
     ```bash
     $ biograph full_pipeline --discovery "--bed regions.bed" ...
     ```
+## Common Error Messages
+
+```bash
+$ biograph
+Traceback:
+...
+ImportError: /lib64/libc.so.6: version `GLIBC_2.14' not found (required by /path/to/bg7/lib/python3.6/site-packages/biograph/_capi_38.so)
+```
+
+This error message can occur when attempting to run BioGraph on an operating system that is unsupported. See [System Requirements](System%20Requirements) for supported operating systems.
 
 ## Getting more help
 
