@@ -18,4 +18,4 @@ Welcome to the online BioGraph™  User's Guide. This guide covers BioGraph v7.0
 
 ## For more help
 
-Contact [Spiral support](mailto:support@spiralgenetics.com) if you have any questions about installing or running BioGraph.
+[Raise an issue](https://github.com/spiralgenetics/biograph/issues) if you have trouble installing or running BioGraph.
