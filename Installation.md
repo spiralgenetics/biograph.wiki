@@ -3,7 +3,7 @@ BioGraph software is designed to run on modern Linux systems. For a full list of
 The BioGraph program and classifier model are distributed in separate files. 
 
 - `BioGraph-7.0.0.tgz`: the BioGraph program and support libraries, available via [GitHub](https://github.com/spiralgenetics/biograph/releases).
-- `biograph_model-7.0.0.ml`: the variant classifier model, downloadable via [https](https://spiral-public.s3.us-west-2.amazonaws.com/models/biograph_model-7.0.0.ml) or s3 at `s3://spiral-public/models/biograph_model-7.0.0.ml`
+- `biograph_model-7.0.0.ml`: the variant classifier model, downloadable via [https](https://archive.spiralgenetics.com/files/models/biograph_model-7.1.0.ml) or s3 at `s3://spiral-archive/models/biograph_model-7.1.0.ml`
 
 The BioGraph program is required for all installations. The classifier model is approximately 7GB, and is required for the `qual_classifier` step.
 
